@@ -78,5 +78,27 @@ Eupatorium perfoliatum|Boneset|Wetland|Summer|Historical use; safety concerns|Op
 Eutrochium purpureum|Sweet Joe-Pye weed|Woodland|Summer|Historical medicinal use|Whorled leaves; pinkish flower clusters
 Vernonia baldwinii|Western ironweed|Prairie|Summer|Historical medicinal use|Purple flower clusters; rough leaves
 Tradescantia ohiensis|Ohio spiderwort|Prairie|Spring|Historical medicinal use|Three blue petals; grasslike leaves
-Yucca glauca|Soapweed yucca|Prairie|Summer|Historical external preparations|Narrow stiff leaves; tall pale flower stalk`;
-const plants=raw.split('\n').map((r,i)=>{let [scientific,name,habitat,season,use,traits]=r.split('|');return {id:scientific.toLowerCase().replaceAll(' ','-'),scientific,name,habitat,season,use,traits,xp:25}});
+Yucca glauca|Soapweed yucca|Prairie|Summer|Historical external preparations|Narrow stiff leaves; tall pale flower stalk
+Zanthoxylum americanum|Northern prickly ash|Woodland edge|Spring|Historical use candidate|Paired prickles and compound leaves
+Eryngium yuccifolium|Rattlesnake master|Prairie|Summer|Historical use candidate|Spiny globular flower heads and strap leaves
+Viburnum rufidulum|Rusty blackhaw|Woodland|Spring|Historical use candidate|Opposite leaves and rusty hairs
+Monarda punctata|Spotted beebalm|Prairie|Summer|Historical use candidate|Spotted flowers and pale showy bracts
+Hamamelis vernalis|Ozark witch hazel|Woodland|Winter|Historical use candidate|Ribbonlike flowers on bare branches
+Liatris punctata|Dotted blazing star|Prairie|Summer|Historical use candidate|Narrow leaves and purple flower spikes
+Hypericum perforatum|St John's wort|Disturbed ground|Summer|Historical use; major drug interactions|Yellow flowers and translucent leaf dots
+Quercus stellata|Post oak|Woodland|Autumn|Historical use candidate|Cross-shaped lobed leaves
+Quercus marilandica|Blackjack oak|Woodland|Autumn|Historical use candidate|Broad three-lobed leaf tips
+Carya illinoinensis|Pecan|Woodland|Autumn|Historical use candidate|Compound leaves and elongated nuts
+Celtis occidentalis|Common hackberry|Woodland|Autumn|Historical use candidate|Asymmetric leaf bases and warty bark
+Morus rubra|Red mulberry|Woodland|Spring|Historical use candidate|Rough variable leaves and aggregate fruits
+Diospyros virginiana|American persimmon|Woodland edge|Autumn|Historical use candidate|Blocky bark and orange fruit
+Prunus americana|American plum|Woodland edge|Spring|Historical use candidate|White flowers and toothed leaves
+Crataegus mollis|Downy hawthorn|Woodland edge|Spring|Historical use candidate|Thorns and hairy lobed leaves
+Asclepias syriaca|Common milkweed|Prairie|Summer|Historical use; toxic|Opposite broad leaves and pink flower clusters
+Asclepias tuberosa|Butterfly milkweed|Prairie|Summer|Historical use; toxic|Orange flower clusters and narrow leaves
+Apocynum cannabinum|Indian hemp|Prairie|Summer|Historical use; toxic|Opposite leaves and slender paired pods
+Clematis virginiana|Virgin's bower|Woodland edge|Summer|Historical use; irritant|Three leaflets and fluffy seed heads
+Passiflora lutea|Yellow passionflower|Woodland edge|Summer|Historical use candidate|Three-lobed leaves and small yellow-green flowers`;
+const entries=raw.split('\n').map((r,i)=>{let [scientific,name,habitat,season,use,traits]=r.split('|');return {id:scientific.toLowerCase().replaceAll(' ','-'),scientific,name,habitat,season,use,traits,xp:25}});
+
+const plants=[...new Map(entries.map(p=>[p.id,p])).values()];
