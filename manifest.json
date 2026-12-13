@@ -1,1 +1,1 @@
-{"name":"HERBARIUM Oklahoma Medicinal Plant Codex","short_name":"HERBARIUM","start_url":"./","display":"standalone","background_color":"#101f19","theme_color":"#18372c","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
+{"name": "The Verdant Grimoire \u2014 The Alchemist\u2019s Path", "short_name": "Grimoire", "start_url": "./", "display": "standalone", "background_color": "#101f19", "theme_color": "#18372c", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
